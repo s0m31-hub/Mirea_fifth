@@ -43,6 +43,15 @@ btn_filter #(128) dbnc(
     .btn_ceo(button_signal_en)
 );
 
+btn_filter #(128) dbnc_reset(
+    .clk(clk),
+    .rst(rst),
+    .ce(1'b1),
+    .btn_in(button_reset_in),
+    .btn_out(reset_signal),
+    .btn_ceo(reset_signal_en)
+);
+
 //filtercon #(128) dbnc(
 //    .clk(clk),
 //    .in_signal(button_in),
@@ -51,13 +60,13 @@ btn_filter #(128) dbnc(
 //    .out_signal_enable(button_signal_en)
 //);
 
-filtercon #(128) dbnc_reset( // поменять
-    .clk(clk),
-    .in_signal(button_reset_in),
-    .clock_enable(1'b1),
-    .out_signal(reset_signal),
-    .out_signal_enable(reset_signal_en)
-);
+// filtercon #(128) dbnc_reset( // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
+//     .clk(clk),
+//     .in_signal(button_reset_in),
+//     .clock_enable(1'b1),
+//     .out_signal(reset_signal),
+//     .out_signal_enable(reset_signal_en)
+// );
 
 clk_divider #(1024) div(
     .clk(clk),

@@ -7,7 +7,7 @@ input ce,
 input btn_in,
 output reg btn_out,
 output reg btn_ceo
-    );
+);
 
 reg BTN_D, BTN_S1;
 reg [CNTR_WIDTH-1:0] FLTR_CNT;
