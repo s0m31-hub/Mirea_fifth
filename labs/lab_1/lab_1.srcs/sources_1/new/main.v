@@ -1,8 +1,7 @@
 `timescale 1ns / 1ps
 module main(
     input clk, speed_up, speed_down, brightness_up, brightness_down, rst,
-    output reg error_output,
-    output pwm_out
+    output r_out
 );
 
 reg [7:0] speed = 8'd1; // Speed of color change
@@ -20,7 +19,7 @@ filtercon #(128) dbnc_spd_up(
     .out_signal(speed_up_signal),
     .out_signal_enable(speed_up_signal_en)
 );
-
+/*
 filtercon #(128) dbnc_spd_down(
     .clk(clk),
     .in_signal(speed_down),
@@ -43,7 +42,7 @@ filtercon #(128) dbnc_brt_down(
     .clock_enable(1'b1),
     .out_signal(brightness_down_signal),
     .out_signal_enable(brightness_down_signal_up)
-);
+); */
 
 // clk_divider #(1024) div(
 //     .clk(clk),
@@ -61,14 +60,24 @@ reg [31:0] cordic_angle_2;
 reg [31:0] cordic_angle_3;
 reg [9:0] trig_table_angle; 
 wire [$clog2(360)-1:0] out;
+wire div_out;
+
+clk_divider#(.CNTR_WDT(17)) divider(
+    .clk(clk),
+    .rst(rst),
+    .div(17'd128000),
+    .clk_div(div_out)
+);
 
 counter#(.step(1), .mod(360)) cntr( // counter from 0 to 360 - angle;
-    .clk(clk),
-    .RE(1'b0),
+    .clk(div_out),
+    .RE(rst),
     .CE(1'b1),
     .dir(1'b0),
     .out(out)
 );
+
+
 
 // always
 // begin
@@ -80,11 +89,17 @@ counter#(.step(1), .mod(360)) cntr( // counter from 0 to 360 - angle;
 // end 
 
 //Idea: implement clk divider for speed of color change;
-always @ (posedge clk)
+always @ (posedge clk)begin
+
+    cordic_angle = ((1 << 32)*{56'b0, out})/360;
+
+    if(speed_up_signal)
+        speed <= speed + 1;
+end
     // cordic_angle = ((1 << 32)*out)/360; // to-do add 2 more for +2pi/3 & -pi/3
     // cordic_angle <= (32'd4294967295 * {23'b0, out}) / 360;
     // cordic_angle <= (32'd4294967296 * out) / 360;
-    cordic_angle = ((1 << 32)*{56'b0, out})/360;
+    
     
 
 
@@ -124,7 +139,7 @@ CORDIC red (
 // );
 
 assign cos_cordic = Xout;
-assign sin_cordic = (Yout + 17'd32768); // calculated sin via CORDIC
+assign sin_cordic = (Yout + 17'd32768) << 3; // calculated sin via CORDIC
 //31994 - max value
 ///-31998 - min value;
 
@@ -137,7 +152,7 @@ PWM_FSM #(.SIZE($clog2(64000))) pwm_r (
     .reset(rst),
     .clk_en(1'b1),
     .pwm_in(sin_cordic), // signed -> unsigned.
-    .pwm_out(pwm_out)
+    .pwm_out(r_out)
 );
 
 // PWM_FSM #(.SIZE(4)) pwm_g (

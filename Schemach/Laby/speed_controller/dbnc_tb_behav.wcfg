@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="dbnc_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="dbnc_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="132.300001 us"></ZoomEndTime>
+      <Cursor1Time time="27.665000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="230"></NameColumnWidth>
+      <ValueColumnWidth column_width="104"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="5" />
+   <wvobject fp_name="group59" type="group">
+      <obj_property name="label">top</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/dbnc_tb/SWITCHES" type="array">
+         <obj_property name="ElementShortName">SWITCHES[15:0]</obj_property>
+         <obj_property name="ObjectShortName">SWITCHES[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/button" type="logic">
+         <obj_property name="ElementShortName">button</obj_property>
+         <obj_property name="ObjectShortName">button</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/button_reset" type="logic">
+         <obj_property name="ElementShortName">button_reset</obj_property>
+         <obj_property name="ObjectShortName">button_reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/speed_up" type="logic">
+         <obj_property name="ElementShortName">speed_up</obj_property>
+         <obj_property name="ObjectShortName">speed_up</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/speed_down" type="logic">
+         <obj_property name="ElementShortName">speed_down</obj_property>
+         <obj_property name="ObjectShortName">speed_down</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/AN" type="array">
+         <obj_property name="ElementShortName">AN[7:0]</obj_property>
+         <obj_property name="ObjectShortName">AN[7:0]</obj_property>
+         <obj_property name="Radix">BINARYRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/SEG" type="array">
+         <obj_property name="ElementShortName">SEG[6:0]</obj_property>
+         <obj_property name="ObjectShortName">SEG[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/NUMBER" type="array">
+         <obj_property name="ElementShortName">NUMBER[31:0]</obj_property>
+         <obj_property name="ObjectShortName">NUMBER[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/button_reset_en" type="logic">
+         <obj_property name="ElementShortName">button_reset_en</obj_property>
+         <obj_property name="ObjectShortName">button_reset_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/r_out" type="logic">
+         <obj_property name="ElementShortName">r_out</obj_property>
+         <obj_property name="ObjectShortName">r_out</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group60" type="group">
+      <obj_property name="label">Main</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/dbnc_tb/cntlr/SWITCHES" type="array">
+         <obj_property name="ElementShortName">SWITCHES[15:0]</obj_property>
+         <obj_property name="ObjectShortName">SWITCHES[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/speed_up" type="logic">
+         <obj_property name="ElementShortName">speed_up</obj_property>
+         <obj_property name="ObjectShortName">speed_up</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/speed_down" type="logic">
+         <obj_property name="ElementShortName">speed_down</obj_property>
+         <obj_property name="ObjectShortName">speed_down</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/button_reset_in" type="logic">
+         <obj_property name="ElementShortName">button_reset_in</obj_property>
+         <obj_property name="ObjectShortName">button_reset_in</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/AN" type="array">
+         <obj_property name="ElementShortName">AN[7:0]</obj_property>
+         <obj_property name="ObjectShortName">AN[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/SEG" type="array">
+         <obj_property name="ElementShortName">SEG[6:0]</obj_property>
+         <obj_property name="ObjectShortName">SEG[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/NUMBER" type="array">
+         <obj_property name="ElementShortName">NUMBER[31:0]</obj_property>
+         <obj_property name="ObjectShortName">NUMBER[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/r_out" type="logic">
+         <obj_property name="ElementShortName">r_out</obj_property>
+         <obj_property name="ObjectShortName">r_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/AN_MASK" type="array">
+         <obj_property name="ElementShortName">AN_MASK[7:0]</obj_property>
+         <obj_property name="ObjectShortName">AN_MASK[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/spd_up_en" type="logic">
+         <obj_property name="ElementShortName">spd_up_en</obj_property>
+         <obj_property name="ObjectShortName">spd_up_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/spd_down_en" type="logic">
+         <obj_property name="ElementShortName">spd_down_en</obj_property>
+         <obj_property name="ObjectShortName">spd_down_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/spd_up_signal" type="logic">
+         <obj_property name="ElementShortName">spd_up_signal</obj_property>
+         <obj_property name="ObjectShortName">spd_up_signal</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/spd_down_signal" type="logic">
+         <obj_property name="ElementShortName">spd_down_signal</obj_property>
+         <obj_property name="ObjectShortName">spd_down_signal</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/reset_signal_en" type="logic">
+         <obj_property name="ElementShortName">reset_signal_en</obj_property>
+         <obj_property name="ObjectShortName">reset_signal_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/reset_signal" type="logic">
+         <obj_property name="ElementShortName">reset_signal</obj_property>
+         <obj_property name="ObjectShortName">reset_signal</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/speed" type="array">
+         <obj_property name="ElementShortName">speed[15:0]</obj_property>
+         <obj_property name="ObjectShortName">speed[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/clk_div" type="logic">
+         <obj_property name="ElementShortName">clk_div</obj_property>
+         <obj_property name="ObjectShortName">clk_div</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group70" type="group">
+      <obj_property name="label">Led</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/dbnc_tb/cntlr/led/AN_MASK" type="array">
+         <obj_property name="ElementShortName">AN_MASK[7:0]</obj_property>
+         <obj_property name="ObjectShortName">AN_MASK[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/led/NUMBER" type="array">
+         <obj_property name="ElementShortName">NUMBER[31:0]</obj_property>
+         <obj_property name="ObjectShortName">NUMBER[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/led/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/led/RESET" type="logic">
+         <obj_property name="ElementShortName">RESET</obj_property>
+         <obj_property name="ObjectShortName">RESET</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/led/AN" type="array">
+         <obj_property name="ElementShortName">AN[7:0]</obj_property>
+         <obj_property name="ObjectShortName">AN[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/led/SEG" type="array">
+         <obj_property name="ElementShortName">SEG[7:0]</obj_property>
+         <obj_property name="ObjectShortName">SEG[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/led/counter_res" type="array">
+         <obj_property name="ElementShortName">counter_res[2:0]</obj_property>
+         <obj_property name="ObjectShortName">counter_res[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/led/AN_REG" type="array">
+         <obj_property name="ElementShortName">AN_REG[7:0]</obj_property>
+         <obj_property name="ObjectShortName">AN_REG[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/led/NUMBER_SPLITTER" type="array">
+         <obj_property name="ElementShortName">NUMBER_SPLITTER[0:7][3:0]</obj_property>
+         <obj_property name="ObjectShortName">NUMBER_SPLITTER[0:7][3:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group81" type="group">
+      <obj_property name="label">clk_div</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/clk_div" type="logic">
+         <obj_property name="ElementShortName">clk_div</obj_property>
+         <obj_property name="ObjectShortName">clk_div</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/l" type="logic">
+         <obj_property name="ElementShortName">l</obj_property>
+         <obj_property name="ObjectShortName">l</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/out" type="array">
+         <obj_property name="ElementShortName">out[8:0]</obj_property>
+         <obj_property name="ObjectShortName">out[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/div" type="array">
+         <obj_property name="ElementShortName">div[31:0]</obj_property>
+         <obj_property name="ObjectShortName">div[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group89" type="group">
+      <obj_property name="label">counter</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/cntr/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/cntr/dir" type="logic">
+         <obj_property name="ElementShortName">dir</obj_property>
+         <obj_property name="ObjectShortName">dir</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/cntr/RE" type="logic">
+         <obj_property name="ElementShortName">RE</obj_property>
+         <obj_property name="ObjectShortName">RE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/cntr/CE" type="logic">
+         <obj_property name="ElementShortName">CE</obj_property>
+         <obj_property name="ObjectShortName">CE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/cntr/out" type="array">
+         <obj_property name="ElementShortName">out[8:0]</obj_property>
+         <obj_property name="ObjectShortName">out[8:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/cntr/step" type="array">
+         <obj_property name="ElementShortName">step[31:0]</obj_property>
+         <obj_property name="ObjectShortName">step[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/dbnc_tb/cntlr/div/cntr/mod" type="array">
+         <obj_property name="ElementShortName">mod[31:0]</obj_property>
+         <obj_property name="ObjectShortName">mod[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
