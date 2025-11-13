@@ -82,8 +82,7 @@ SevenSegmentLED led(
     .SEG(SEG)
 );
 
-fsm #(4, 4)fsm1 (
-    .n(n),
+fsm #(8)fsm(
     .clk(clk),
     .reset(reset_signal),
     .R_I(R_I), // todo button_signal_en
@@ -98,10 +97,46 @@ always@(posedge clk)
 begin
     if (reset_signal)
     begin
-        
+        NUMBER <= 0;
+        AN_MASK <= 8'b00000000;
+        flag <= 1'b1;
+        error_flag <= 0;
+        error_output <= 0;
     end
-    else 
-    
-    end
+    else if(!error_flag) // Не ошибк на платне
+        for(i = 0; i < 16; i = i + 1)
+        begin
+            NUMBER[]
+        end
+        if (button_signal_en)
+        begin
+            // if(flag)begin
+            //     flag <= 0;
+            //     n <= SWITCHES;
+            //     if(SWITCHES > 8)begin
+            //         error_output <= 1'b1;
+            //         error_flag <= 1'b1;
+            //     end
+            // end
+            // else begin
+            //     if(!R_O)begin
+            //         R_I <= 1'b1;
+            //         dataIn <= SWITCHES;
+            //         NUMBER <= {NUMBER[27:0], SWITCHES}; 
+            //         AN_MASK <= {AN_MASK[6:0], 1'b0};
+            //     end                   
+            // end
+
+        end
+        else begin
+            if(R_O)begin
+                NUMBER <= 0;
+                NUMBER <= dataOut;
+                AN_MASK <= 8'b11111111;
+                AN_MASK = AN_MASK << n;
+            end
+            R_I <= 0;
+        end
 end
+
 endmodule
