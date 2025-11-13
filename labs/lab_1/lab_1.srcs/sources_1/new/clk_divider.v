@@ -9,7 +9,7 @@ module clk_divider#(CNTR_WDT = 8)(
 
 reg [CNTR_WDT - 1:0] counter;
 initial begin
-    counter = {(CNTR_WDT){1'b0}};
+    counter <= 0;
 end
 
 always@(posedge clk or posedge rst)begin
@@ -18,9 +18,9 @@ always@(posedge clk or posedge rst)begin
         clk_div <= 0;
     end
     else begin
-        counter = (counter + 1) % div;
-        if(counter == 0)clk_div = 1'b1;
-        else clk_div = 1'b0;
+        counter <= (counter + 1) % div;
+        if(counter == div - 1)clk_div <= 1'b1;
+        else clk_div <= 1'b0;
     end
 end
 

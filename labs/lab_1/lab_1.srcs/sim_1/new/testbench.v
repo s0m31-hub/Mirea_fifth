@@ -29,8 +29,7 @@ main uut (
     .speed_down(speed_down),
     .brightness_up(brightness_up),
     .brightness_down(brightness_down),
-    .error_output(error_output),
-    .pwm_out(pwm_out)
+    .r_out(pwm_out)
 );
 
 // Clock generation

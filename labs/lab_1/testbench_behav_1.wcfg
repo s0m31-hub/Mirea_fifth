@@ -11,15 +11,15 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
-      <ZoomEndTime time="36.980000001 ms"></ZoomEndTime>
-      <Cursor1Time time="10.175140000 ms"></Cursor1Time>
+      <ZoomStartTime time="0.630100000 ms"></ZoomStartTime>
+      <ZoomEndTime time="7.140100001 ms"></ZoomEndTime>
+      <Cursor1Time time="6.055100000 ms"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="276"></NameColumnWidth>
-      <ValueColumnWidth column_width="116"></ValueColumnWidth>
+      <ValueColumnWidth column_width="104"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="42" />
+   <WVObjectSize size="49" />
    <wvobject fp_name="/testbench/clk" type="logic">
       <obj_property name="ElementShortName">clk</obj_property>
       <obj_property name="ObjectShortName">clk</obj_property>
@@ -92,13 +92,13 @@
       <obj_property name="ElementShortName">brightness_down</obj_property>
       <obj_property name="ObjectShortName">brightness_down</obj_property>
    </wvobject>
-   <wvobject fp_name="/testbench/uut/error_output" type="logic">
-      <obj_property name="ElementShortName">error_output</obj_property>
-      <obj_property name="ObjectShortName">error_output</obj_property>
+   <wvobject fp_name="/testbench/uut/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
    </wvobject>
-   <wvobject fp_name="/testbench/uut/pwm_out" type="logic">
-      <obj_property name="ElementShortName">pwm_out</obj_property>
-      <obj_property name="ObjectShortName">pwm_out</obj_property>
+   <wvobject fp_name="/testbench/uut/r_out" type="logic">
+      <obj_property name="ElementShortName">r_out</obj_property>
+      <obj_property name="ObjectShortName">r_out</obj_property>
    </wvobject>
    <wvobject fp_name="/testbench/uut/speed" type="array">
       <obj_property name="ElementShortName">speed[7:0]</obj_property>
@@ -143,9 +143,6 @@
    <wvobject fp_name="/testbench/uut/cordic_angle" type="array">
       <obj_property name="ElementShortName">cordic_angle[31:0]</obj_property>
       <obj_property name="ObjectShortName">cordic_angle[31:0]</obj_property>
-      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
-      <obj_property name="CellHeight">100</obj_property>
-      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/testbench/uut/cordic_angle_2" type="array">
       <obj_property name="ElementShortName">cordic_angle_2[31:0]</obj_property>
@@ -164,6 +161,34 @@
       <obj_property name="ObjectShortName">out[8:0]</obj_property>
       <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
       <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/uut/div_out" type="logic">
+      <obj_property name="ElementShortName">div_out</obj_property>
+      <obj_property name="ObjectShortName">div_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/uut/divider/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/uut/divider/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/uut/divider/div" type="array">
+      <obj_property name="ElementShortName">div[8:0]</obj_property>
+      <obj_property name="ObjectShortName">div[8:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/uut/divider/clk_div" type="logic">
+      <obj_property name="ElementShortName">clk_div</obj_property>
+      <obj_property name="ObjectShortName">clk_div</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/uut/divider/counter" type="array">
+      <obj_property name="ElementShortName">counter[8:0]</obj_property>
+      <obj_property name="ObjectShortName">counter[8:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/testbench/uut/divider/CNTR_WDT" type="array">
+      <obj_property name="ElementShortName">CNTR_WDT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CNTR_WDT[31:0]</obj_property>
    </wvobject>
    <wvobject fp_name="/testbench/uut/Xin" type="array">
       <obj_property name="ElementShortName">Xin[15:0]</obj_property>
@@ -184,16 +209,16 @@
    <wvobject fp_name="/testbench/uut/cos_cordic" type="array">
       <obj_property name="ElementShortName">cos_cordic[16:0]</obj_property>
       <obj_property name="ObjectShortName">cos_cordic[16:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
       <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
       <obj_property name="CellHeight">100</obj_property>
-      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/testbench/uut/sin_cordic" type="array">
       <obj_property name="ElementShortName">sin_cordic[16:0]</obj_property>
       <obj_property name="ObjectShortName">sin_cordic[16:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
       <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
       <obj_property name="CellHeight">100</obj_property>
-      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/testbench/uut/pi" type="other">
       <obj_property name="ElementShortName">pi</obj_property>

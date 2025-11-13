@@ -1,0 +1,16 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/atan_table.vh,1761102559,verilog,,,,,,,,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.sim/sim_1/behav/xsim/glbl.v,1761102559,verilog,,,,glbl,,,,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sim_1/new/tb_clk_divider.v,1761119049,verilog,,,,tb_clk_divider,,,../../../../,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sim_1/new/testbench.v,1761119690,verilog,,,,testbench,,,../../../../,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/CORDIC.v,1761102561,verilog,,M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/PWM_FSM.v,M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/atan_table.vh,CORDIC,,,../../../../,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/PWM_FSM.v,1761102561,verilog,,M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/clk_divider.v,,PWM_FSM,,,../../../../,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/clk_divider.v,1761119530,verilog,,M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/counter.v,,clk_divider,,,../../../../,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/counter.v,1761102561,verilog,,M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/dtrigger.v,,counter,,,../../../../,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/dtrigger.v,1761102561,verilog,,M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/filtercon.v,,dtrigger,,,../../../../,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/filtercon.v,1761102561,verilog,,M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/main.v,,filtercon,,,../../../../,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/main.v,1761122864,verilog,,M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/synchro.v,,main,,,../../../../,,,,,
+M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sources_1/new/synchro.v,1761102561,verilog,,M:/2010/IVBO-11-23/Timur_Tuk/lab_1_2/lab_1/lab_1.srcs/sim_1/new/testbench.v,,synchro,,,../../../../,,,,,
