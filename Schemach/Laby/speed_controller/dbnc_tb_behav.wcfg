@@ -11,13 +11,13 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
-      <ZoomEndTime time="132.300001 us"></ZoomEndTime>
-      <Cursor1Time time="27.665000 us"></Cursor1Time>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="13.270000001 ms"></ZoomEndTime>
+      <Cursor1Time time="0.009295000 ms"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="230"></NameColumnWidth>
-      <ValueColumnWidth column_width="104"></ValueColumnWidth>
+      <ValueColumnWidth column_width="100"></ValueColumnWidth>
    </column_width_setting>
    <WVObjectSize size="5" />
    <wvobject fp_name="group59" type="group">
@@ -141,6 +141,7 @@
       <wvobject fp_name="/dbnc_tb/cntlr/speed" type="array">
          <obj_property name="ElementShortName">speed[15:0]</obj_property>
          <obj_property name="ObjectShortName">speed[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
       </wvobject>
       <wvobject fp_name="/dbnc_tb/cntlr/clk_div" type="logic">
          <obj_property name="ElementShortName">clk_div</obj_property>
