@@ -1,86 +1,41 @@
 `timescale 1ns / 1ps
 module main(
-    input [3:0] SWITCHES,
-    input button_in, clk, button_reset_in,
+    input [15:0] SWITCHES,
+    input enter, clk, reset_in,
     output [7:0] AN,
     output [6:0] SEG,
     output reg [31:0] NUMBER,
-    output wire button_en,
-    output wire button_reset_en,
-    output reg error_output
+    output r_out
 );
 
 reg[7:0] AN_MASK = 8'b11111111;
-reg [3:0] dataIn;
+wire enter_signal;
+wire enter_signal_en;
+wire reset_signal;
+wire reset_signal_en;
+
+reg [15:0] dataIn;
 wire [15:0] dataOut;
-reg [3:0] n; 
+
 reg flag;
 reg error_flag;
+
 wire R_O;
 reg R_I;
 
-initial begin
-    NUMBER <= 0;
-    dataIn <= 0;
-    flag <= 1'b1;
-    R_I <= 0;
-    error_flag <= 0;
-end
-
-//input clk,
-//input rst,
-//input ce,
-//input btn_in,
-//output reg btn_out,
-//output reg btn_ceo
-
-//btn_filter #(128) dbnc(
-//    .clk(clk),
-//    .rst(rst),
-//    .ce(1'b1),
-//    .btn_in(button_in),
-//    .btn_out(button_signal),
-//    .btn_ceo(button_signal_en)
-//);
-
-//btn_filter #(128) dbnc_reset(
-//    .clk(clk),
-//    .rst(rst),
-//    .ce(1'b1),
-//    .btn_in(button_reset_in),
-//    .btn_out(reset_signal),
-//    .btn_ceo(reset_signal_en)
-//);
-
 debouncer #(128) dbnc(
 .clk(clk),
-.in_signal(button_in),
+.in_signal(enter),
 .clock_enable(1'b1),
-.out_signal(button_signal),
-.out_signal_enable(button_signal_en));
+.out_signal(enter_signal),
+.out_signal_enable(enter_signal_en));
 
 debouncer #(128) dbnc_reset(
 .clk(clk),
-.in_signal(button_reset_in),
+.in_signal(reset_in),
 .clock_enable(1'b1),
 .out_signal(reset_signal),
 .out_signal_enable(reset_signal_en));
-
-//filtercon #(128) dbnc(
-//    .clk(clk),
-//    .in_signal(button_in),
-//    .clock_enable(1'b1),
-//    .out_signal(button_signal),
-//    .out_signal_enable(button_signal_en)
-//);
-
-// filtercon #(128) dbnc_reset( // ��������
-//     .clk(clk),
-//     .in_signal(button_reset_in),
-//     .clock_enable(1'b1),
-//     .out_signal(reset_signal),
-//     .out_signal_enable(reset_signal_en)
-// );
 
 clk_divider #(1024) div(
     .clk(clk),
@@ -106,15 +61,36 @@ fsm #(4, 4)fsm1 (
     .R_O(R_O) // todo
 );
 
+initial begin
+    NUMBER <= 0;
+    dataIn <= 0;
+    flag <= 1'b1;
+    R_I <= 0;
+    error_flag <= 0;
+end
+
+
 integer i;
 always@(posedge clk)
 begin
     if (reset_signal)
     begin
-        
+        NUMBER <= 0;
+        AN_MASK <= 8'b1111_1111;
     end
-    else 
-    
+    else begin
+        if(enter_signal_en)begin
+            R_I <= 1;
+            dataIn <= SWITCHES;
+        end
+        else begin
+            if(R_O)begin
+                NUMBER <= dataOut;
+                AN_MASK <= 8'b11111111;
+                AN_MASK = AN_MASK << n;
+            end
+            R_I <= 0;
+        end
     end
 end
 endmodule

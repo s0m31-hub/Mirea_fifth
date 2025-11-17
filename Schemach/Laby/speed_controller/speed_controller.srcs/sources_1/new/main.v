@@ -53,7 +53,7 @@ SevenSegmentLED led(
 
 PWM_FSM #(.SIZE(16)) pwm_r (
     .clk(clk),
-    .reset(1'b0),
+    .reset(reset_signal),
     .clk_en(1'b1),
     .pwm_in(speed), // signed -> unsigned.
     .pwm_out(r_out)
