@@ -1,0 +1,12 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sim_1/new/dbnc_tb.v,1762897884,verilog,,,,dbnc_tb,,,,,,,,
+D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/PWM_FSM.v,1762896902,verilog,,D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/SevenSegmentLED.v,,PWM_FSM,,,,,,,,
+D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/SevenSegmentLED.v,1762896895,verilog,,D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/clk_divider.v,,SevenSegmentLED,,,,,,,,
+D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/clk_divider.v,1762606303,verilog,,D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/counter.v,,clk_divider,,,,,,,,
+D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/counter.v,1762606319,verilog,,D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/debounce.v,,counter,,,,,,,,
+D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/debounce.v,1762607628,verilog,,D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/main.v,,debounce;dtrigger;synchro,,,,,,,,
+D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/main.v,1762897386,verilog,,D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sim_1/new/dbnc_tb.v,,main,,,,,,,,

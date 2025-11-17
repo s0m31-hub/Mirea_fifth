@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../speed_controller.srcs/sources_1/new/PWM_FSM.v" \
+"../../../../speed_controller.srcs/sources_1/new/SevenSegmentLED.v" \
+"../../../../speed_controller.srcs/sources_1/new/clk_divider.v" \
+"../../../../speed_controller.srcs/sources_1/new/counter.v" \
+"../../../../speed_controller.srcs/sources_1/new/debounce.v" \
+"../../../../speed_controller.srcs/sources_1/new/main.v" \
+"../../../../speed_controller.srcs/sim_1/new/dbnc_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

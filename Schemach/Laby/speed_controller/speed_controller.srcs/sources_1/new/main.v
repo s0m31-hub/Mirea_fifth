@@ -4,10 +4,11 @@ module main(
     input speed_up, speed_down, button_reset_in, clk,
     output [7:0] AN,
     output [6:0] SEG,
-    output reg [31:0] NUMBER,
+    // output reg [31:0] NUMBER,
     output r_out
 );
 
+reg [31:0] NUMBER;
 reg[7:0] AN_MASK = 8'b11111111;
 wire spd_up_en;
 wire spd_down_en;

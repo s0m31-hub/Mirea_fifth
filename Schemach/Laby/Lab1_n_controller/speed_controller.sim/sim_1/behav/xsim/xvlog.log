@@ -1,0 +1,17 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/PWM_FSM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PWM_FSM
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/SevenSegmentLED.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module SevenSegmentLED
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/clk_divider.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module clk_divider
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module counter
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/debounce.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module debounce
+INFO: [VRFC 10-311] analyzing module synchro
+INFO: [VRFC 10-311] analyzing module dtrigger
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/main.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module main
+WARNING: [VRFC 10-2938] 'speed' is already implicitly declared on line 58 [D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sources_1/new/main.v:62]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Fifth_semestr/Schemach/Laby/speed_controller/speed_controller.srcs/sim_1/new/dbnc_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dbnc_tb
